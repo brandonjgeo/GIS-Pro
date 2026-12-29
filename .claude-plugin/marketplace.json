@@ -1,0 +1,20 @@
+{
+  "name": "gis-pro",
+  "description": "GIS Pro: a GIS expert skill for ArcGIS, QGIS, Python, GDAL and PostGIS work.",
+  "owner": {
+    "name": "Brandon George",
+    "url": "https://github.com/brandonjgeo"
+  },
+  "plugins": [
+    {
+      "name": "gis-pro",
+      "source": "./",
+      "description": "GIS expert for ArcGIS Pro, ArcPy, QGIS/PyQGIS, GDAL, GeoPandas, PostGIS and spatial analysis.",
+      "version": "1.1.0",
+      "category": "gis",
+      "tags": ["gis", "arcgis", "arcpy", "qgis", "gdal", "postgis", "geospatial", "python"],
+      "homepage": "https://github.com/brandonjgeo/GIS-Pro",
+      "repository": "https://github.com/brandonjgeo/GIS-Pro"
+    }
+  ]
+}

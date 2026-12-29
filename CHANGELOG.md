@@ -1,3 +1,16 @@
+## [Unreleased]
+
+### Added
+- GIS Pro as an Agent Skill in `skills/gis-pro/SKILL.md`, for Claude, Claude Code, the Gemini app and other tools that read the skill format.
+- Claude Code marketplace listing in `.claude-plugin/marketplace.json`.
+- `scripts/package_skill.py` to validate the skill and build `dist/gis-pro.zip` for upload.
+- Example prompts in `examples/prompts.md`.
+- Desktop app architecture, roadmap and open decisions in `docs/`, and placeholder `engine/` and `app/` folders.
+
+### Updated
+- Skill description rewritten to say when the skill should be used, so assistants load it at the right time.
+- README now covers installing the skill on each platform and the desktop app plan.
+
 ## [1.0.4] - 2024-12-20
 
 ### Updated
@@ -55,7 +68,3 @@
 
 ### Known Issues
 - No known issues at this time.
-
-## [Unreleased]
-
-- Potential features and improvements that are being considered or developed for future releases. 
