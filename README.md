@@ -66,6 +66,10 @@ app/                   Planned: desktop app shell and map interface
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to suggest changes to the skill or the app.
 
+## License
+
+GIS Pro is licensed under the [GNU General Public License v3.0](LICENSE). You can use, change and share it, including commercially, as long as anything you distribute that is based on it is also released under the GPL with its source code.
+
 ## Contact
 
 For questions or feedback, contact [Brandon George](https://github.com/brandonjgeo).

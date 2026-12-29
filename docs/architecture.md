@@ -101,4 +101,4 @@ In practice the app loads the Skill as the assistant's GIS instructions, and the
 
 ## Licensing of dependencies
 
-All the libraries proposed above use permissive or weak copyleft licenses (MIT, BSD, Apache 2.0, and LGPL for GEOS through Shapely), which allow any license for GIS Pro itself. Reusing code from QGIS would require GIS Pro to be released under the GPL, so this plan avoids copying QGIS code and reads QGIS project files instead. **Decision:** project license.
+GIS Pro is licensed under GPL 3.0. All the libraries proposed above use permissive or weak copyleft licenses (MIT, BSD, Apache 2.0, and LGPL for GEOS through Shapely), which are compatible with it. QGIS code would be license-compatible too, but this plan still avoids copying it and reads QGIS project files instead, so that GIS Pro can also be offered under a commercial license later. See [decisions.md](decisions.md#keeping-the-commercial-license-option-open).

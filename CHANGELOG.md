@@ -5,6 +5,7 @@
 - Claude Code marketplace listing in `.claude-plugin/marketplace.json`.
 - `scripts/package_skill.py` to validate the skill and build `dist/gis-pro.zip` for upload.
 - Example prompts in `examples/prompts.md`.
+- GPL 3.0 license.
 - Desktop app architecture, roadmap and open decisions in `docs/`, and placeholder `engine/` and `app/` folders.
 
 ### Updated
