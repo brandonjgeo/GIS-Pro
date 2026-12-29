@@ -15,6 +15,16 @@ There are many ways to contribute to GIS Pro:
 - **Feature Requests:** Suggest new features or enhancements.
 - **Code Contributions:** Submit patches and features. Our project appreciates code contributions.
 
+## Before you send code
+
+GIS Pro is licensed under GPL 3.0, and the project may also offer a commercial license in the future. Code contributions will need a contributor license agreement, which isn't set up yet. Until it is, issues, ideas and documentation suggestions are the best ways to help.
+
+## Where things live
+
+- **The skill:** `skills/gis-pro/SKILL.md`. After editing it, run `python3 scripts/package_skill.py --check` to make sure it still validates.
+- **The desktop app plan:** `docs/architecture.md`, `docs/roadmap.md` and `docs/decisions.md`. Proposals to change a decision are welcome as issues or pull requests.
+- **Engine and app code:** `engine/` and `app/`, once work on them starts.
+
 ## Pull Request Guidelines
 - Keep your pull requests concise and focus on one feature or bug fix.
 - Include screenshots and animated GIFs in your pull request whenever required.
